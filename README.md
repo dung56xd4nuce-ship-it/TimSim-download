@@ -1,6 +1,6 @@
 # Tải Tìm Sim cho Android
 
-**[Tải TimSim.apk](https://github.com/dung56xd4nuce-ship-it/TimSim-download/raw/main/TimSim.apk)** (bản 1.2, khoảng 6 MB, Android 7 trở lên)
+**[Tải TimSim.apk](https://github.com/dung56xd4nuce-ship-it/TimSim-download/raw/main/TimSim.apk)** (bản 1.3, khoảng 6 MB, Android 7 trở lên)
 
 1. Mở trang này trên điện thoại, bấm link tải.
 2. Mở file vừa tải, cho phép cài từ nguồn này nếu máy hỏi.
